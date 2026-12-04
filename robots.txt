@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /internal-notes-2024/
+Disallow: /cgi-bin/
+Sitemap: /sitemap.xml
